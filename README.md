@@ -4,8 +4,8 @@
   <p><b>Глобальне голосове диктування для Windows українською (та ще 87 мовами) прямо туди, де стоїть курсор</b></p>
 
   <p>
-    <a href="https://github.com/okarynskyi/VoxCursor/releases/latest/download/VoxCursor_Setup_1.0.0.exe">
-      <img src="https://img.shields.io/badge/%E2%AC%87_%D0%97%D0%B0%D0%B2%D0%B0%D0%BD%D1%82%D0%B0%D0%B6%D0%B8%D1%82%D0%B8_VoxCursor_Setup_1.0.0.exe-Windows_10%2F11_(x64)-4F46E5?style=for-the-badge" alt="Завантажити VoxCursor Setup" />
+    <a href="https://github.com/okarynskyi/VoxCursor/releases/latest/download/VoxCursor_Setup_1.0.1.exe">
+      <img src="https://img.shields.io/badge/%E2%AC%87_%D0%97%D0%B0%D0%B2%D0%B0%D0%BD%D1%82%D0%B0%D0%B6%D0%B8%D1%82%D0%B8_VoxCursor_Setup_1.0.1.exe-Windows_10%2F11_(x64)-4F46E5?style=for-the-badge" alt="Завантажити VoxCursor Setup" />
     </a>
   </p>
 
@@ -44,7 +44,7 @@
 
 ## Встановлення (без Python)
 
-1. Завантажте інсталятор **[VoxCursor_Setup_1.0.0.exe](https://github.com/okarynskyi/VoxCursor/releases/latest/download/VoxCursor_Setup_1.0.0.exe)** (або зі сторінки [Releases](https://github.com/okarynskyi/VoxCursor/releases)).
+1. Завантажте інсталятор **[VoxCursor_Setup_1.0.1.exe](https://github.com/okarynskyi/VoxCursor/releases/latest/download/VoxCursor_Setup_1.0.1.exe)** (або зі сторінки [Releases](https://github.com/okarynskyi/VoxCursor/releases)).
 2. Запустіть файл і пройдіть стандартний майстер встановлення (встановлювати Python або мати права Адміністратора **не потрібно**).
    > *Примітка про Windows SmartScreen:* оскільки це незалежний open-source проєкт без платного корпоративного сертифіката цифрового підпису, при першому запуску Windows може показати синє вікно захисника. Натисніть **«Докладніше» (More info) → «Виконати в будь-якому разі» (Run anyway)**.
 3. Після запуску іконка мікрофона з'явиться у системному треї біля годинника, і відкриється вікно **Налаштування**.
@@ -110,7 +110,7 @@ py -3.13 -m venv .venv
   ```powershell
   .\build_exe.ps1
   ```
-- Зібрати повноцінний Windows-інсталятор `dist\VoxCursor_Setup_1.0.0.exe` (потрібен встановлений [Inno Setup 6/7](https://jrsoftware.org/isinfo.php)):
+- Зібрати повноцінний Windows-інсталятор `dist\VoxCursor_Setup_1.0.1.exe` (потрібен встановлений [Inno Setup 6/7](https://jrsoftware.org/isinfo.php)):
   ```powershell
   .\build_installer.ps1
   ```

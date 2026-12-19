@@ -1,6 +1,6 @@
 ﻿; Inno Setup 6/7 Installer Script for VoxCursor
 #define MyAppName "VoxCursor"
-#define MyAppVersion "1.0.0"
+#define MyAppVersion "1.0.1"
 #define MyAppPublisher "VoxCursor"
 #define MyAppURL "https://aistudio.google.com/apikey"
 #define MyAppExeName "VoxCursor.exe"

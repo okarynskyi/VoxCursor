@@ -210,3 +210,32 @@ def test_numpy_free_pcm_audio_helpers() -> None:
     assert len(start_pcm) > 1000
     assert len(start_pcm) % 2 == 0
 
+
+def test_settings_dialog_resizable_scrollable_and_window_buttons(monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.setenv("QT_QPA_PLATFORM", "offscreen")
+    from PySide6.QtCore import Qt
+    from PySide6.QtWidgets import QApplication, QScrollArea
+
+    from voxcursor.settings_dialog import SettingsDialog
+
+    app = QApplication.instance() or QApplication([])
+    dlg = SettingsDialog(AppConfig())
+
+    flags = dlg.windowFlags()
+    assert bool(flags & Qt.WindowType.WindowMinimizeButtonHint)
+    assert bool(flags & Qt.WindowType.WindowMaximizeButtonHint)
+    assert bool(flags & Qt.WindowType.WindowCloseButtonHint)
+    assert dlg.isSizeGripEnabled() is True
+
+    # Must contain an internal QScrollArea and allow shrinking to compact screens
+    scroll_areas = dlg.findChildren(QScrollArea)
+    assert len(scroll_areas) == 1
+    assert dlg.minimumWidth() <= 400
+    assert dlg.minimumHeight() <= 300
+
+    dlg.resize(390, 290)
+    assert dlg.width() == 390
+    assert dlg.height() == 290
+    dlg.close()
+    assert app is not None
+

@@ -84,6 +84,7 @@ if ($LASTEXITCODE -ne 0) {
     Write-Error "Inno Setup compilation failed."
 }
 
-$setupExe = Join-Path $PSScriptRoot "dist\VoxCursor_Setup_1.0.0.exe"
+$ver = (& $py -c "import voxcursor; print(voxcursor.__version__)").Trim()
+$setupExe = Join-Path $PSScriptRoot "dist\VoxCursor_Setup_$ver.exe"
 $sizeMb = [math]::Round((Get-Item $setupExe).Length / 1MB, 1)
 Write-Host "`nDone! Windows installer ready: $setupExe ($sizeMb MB)" -ForegroundColor Green
