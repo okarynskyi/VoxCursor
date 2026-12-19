@@ -1,0 +1,29 @@
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Python cache & test artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# PyInstaller & Inno Setup build outputs
+build/
+dist/
+*.spec
+
+# Local configs, secrets & logs (never commit API keys)
+config.json
+*.log
+.env
+.env.*
+
+# IDE / OS metadata
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store

@@ -1,0 +1,26 @@
+VoxCursor — Third-Party Open-Source Software Notices
+=====================================================
+
+VoxCursor uses the following third-party open-source components:
+
+1. Qt for Python (PySide6) and Qt 6 Libraries
+   License: GNU Lesser General Public License v3.0 (LGPLv3)
+   Website: https://www.qt.io / https://wiki.qt.io/Qt_for_Python
+   Notice: Qt and PySide6 libraries are dynamically linked as separate shared
+   libraries (.dll / .pyd) inside the application's `_internal\PySide6` directory.
+   Under the terms of the LGPLv3, users are free to inspect or replace these
+   shared libraries with compatible versions. Full LGPLv3 license text:
+   https://www.gnu.org/licenses/lgpl-3.0.txt
+
+2. Google Gen AI Python SDK (google-genai)
+   License: Apache License 2.0
+   Website: https://github.com/googleapis/python-genai
+   Full license text: https://www.apache.org/licenses/LICENSE-2.0
+
+3. python-sounddevice & PortAudio
+   License: MIT License
+   Website: https://python-sounddevice.readthedocs.io / https://www.portaudio.com
+
+4. Python Runtime & Standard Library
+   License: Python Software Foundation License v2 (PSFLv2)
+   Website: https://www.python.org
