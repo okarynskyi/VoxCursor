@@ -1,6 +1,7 @@
 <div align="center">
   <img src="assets/logo.png" alt="VoxCursor Logo" width="96" height="96" />
   <h1>VoxCursor</h1>
+  <p>🇺🇦 Українська &nbsp;|&nbsp; <a href="README.en.md">🇬🇧 English</a></p>
   <p><b>Глобальне голосове диктування для Windows українською (та ще 87 мовами) прямо туди, де стоїть курсор</b></p>
 
   <p>
