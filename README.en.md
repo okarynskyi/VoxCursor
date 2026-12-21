@@ -15,6 +15,8 @@
     <img src="https://img.shields.io/badge/Powered%20by-Gemini%20Transcribe%20Live%201-06B6D4?style=flat-square&logo=google" alt="Gemini Transcribe Live 1" />
     <img src="https://img.shields.io/badge/License-MIT-22C55E?style=flat-square" alt="MIT License" />
   </p>
+
+  <p>🎬 <a href="promo/VoxCursor_Promo_9x16.mp4"><b>Watch short video guide (Ukrainian)</b></a></p>
 </div>
 
 ---

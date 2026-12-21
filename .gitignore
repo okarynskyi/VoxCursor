@@ -15,6 +15,9 @@ htmlcov/
 build/
 dist/
 *.spec
+promo/*
+!promo/VoxCursor_Promo_9x16.mp4
+promo_assets/
 
 # Local configs, secrets & logs (never commit API keys)
 config.json
